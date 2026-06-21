@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "candy-in-wonderland",
+      "cwd": "C:\\Users\\fredd\\OneDrive\\Desktop\\WavySites\\APP DEVELOPMENT\\Candy\\game\\Retro-Adventure-Polish\\artifacts\\candy-in-wonderland",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["exec", "vite", "--config", "vite.config.local.ts", "--port", "5179"],
+      "port": 5179
+    }
+  ]
+}
